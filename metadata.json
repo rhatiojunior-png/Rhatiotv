@@ -1,0 +1,8 @@
+{
+  "name": "RhatioTV",
+  "description": "A polished video feed application with a modern, dark-themed interface inspired by social media platforms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
